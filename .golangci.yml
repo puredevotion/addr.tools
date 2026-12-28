@@ -1,6 +1,5 @@
 # golangci-lint config, shared shape across every Go repo in this ecosystem
-# (dafs's ci/ module, homelab's ci/dagger + experiments/ra-dnr) — one
-# consistent lint/SAST bar regardless of which repo is public.
+# (dafs, coredns-plugins, ...): one consistent lint/SAST bar regardless of which repo is public.
 #
 # v2 schema (migrated from v1 via `golangci-lint migrate` — no v1.x release
 # builds against Go 1.26, so staying on v1 stopped being an option once
